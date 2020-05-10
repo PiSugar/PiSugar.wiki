@@ -1,1 +1,9 @@
+<p align="center">
+  <img width="320" src="https://raw.githubusercontent.com/JdaieLin/PiSugar/master/logo.jpg">
+</p>
+
 Welcome to the PiSugar wiki!
+
+PiSugar Kitchen begins on developing battery solutions for raspberry pi zero, in what we think is the best way.
+
+We believe we can help pi lovers to achieve their dreams with our knowledge and passion.
