@@ -8,9 +8,15 @@ Based on PiSugar1, we added UPS, RTC and I2C features on this version.
 
 #### Note: make sure you are not running any PHAT or other program occupying i2c address 0x75 and 0x32. Writing  unexpected data into this two address will cause damage.
 
+## Hardware SPECS
+
+* PowerIC: Injoince IP5306 (Charging) and IP5209 (Output)
+* RTC: SD3078
+* MicroUSB: charging port
+* Power Switch
+* Programable Tap Button
+
 ## Hardware Installation
-
-
 
 <p>
   <img width="320" src="http://cdn.pisugar.com/img/pisugar2-install.jpeg?imageView2/0/w/500">
