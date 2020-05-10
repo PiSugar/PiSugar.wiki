@@ -87,3 +87,7 @@ PiSugar2 has some solder pads for developers to debug or add other functions.
 </p>
 
 
+## Documents
+
+Please refer to: https://github.com/PiSugar/pisugar-documents
+
