@@ -16,6 +16,9 @@ So here comes PiSugar2 Pro, a special PiSugar version for Raspberry Pi 2/3A/3B/3
 * RTC: SD3078
 * Type-c: charging port, with E-mark support
 * MicroUSB: charging port
+* PH2.0 Battery Plug
+* Power Switch & Turbo Switch
+* Programable Tap Button
 
 <p align="left">
   <img width="400" src="http://cdn.pisugar.com/img/pro-1.JPG?imageView2/0/w/800">
