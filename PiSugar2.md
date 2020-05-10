@@ -35,7 +35,7 @@ After finished, you can manage the battery by visiting http://\<your raspberry i
   <img width="600" src="http://cdn.pisugar.com/pisugar2/images/ui.png?imageView2/0/w/800">
 </p>
 
-PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less than 2% pi0 cpu) and exquisite designed webUI.
+PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less than 2% pi0 cpu) and exquisite designed webUI. https://github.com/PiSugar/pisugar-power-manager-rs
 
 ## API
 
