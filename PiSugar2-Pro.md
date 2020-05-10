@@ -89,7 +89,9 @@ Case for PiSugar2 pro is under developing.
 
 ## Turbo Mode
 
+## Documents
 
+Please refer to: https://github.com/PiSugar/pisugar-documents
 
 
 
