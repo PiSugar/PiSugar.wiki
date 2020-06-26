@@ -10,7 +10,7 @@ Based on PiSugar1, we added UPS, RTC and I2C features on this version.
 
 ## Hardware SPECS
 
-* PowerIC: Injoince IP5306 (Charging) and IP5209 (Output)
+* PowerIC: Injoince IP5209
 * RTC: SD3078
 * MicroUSB: charging port
 * Power Switch
