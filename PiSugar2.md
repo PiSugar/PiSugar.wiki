@@ -72,7 +72,7 @@ We are developing 3D models based on the PiSugar1. Except the shell part, the ot
 
 You can get PiSugar2 shell model here: https://github.com/PiSugar/PiSugar/tree/master/model2
 
-Other basic components: https://github.com/PiSugar/PiSugar/tree/master/model1
+Other basic components: https://github.com/PiSugar/PiSugar/tree/master/model
 
 Lids for PHATs: https://github.com/PiSugar/pisugar-case-pihat-cap
 
