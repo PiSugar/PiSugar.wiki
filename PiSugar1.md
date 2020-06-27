@@ -29,6 +29,6 @@ With iron sheets inside, you can place your pi zero anywhere with magnet.
 
 ## 3D Printed Case
 
-Basic components: https://github.com/PiSugar/PiSugar/tree/master/model1
+Basic components: https://github.com/PiSugar/PiSugar/tree/master/model
 
 Lids for PHATs: https://github.com/PiSugar/pisugar-case-pihat-cap
