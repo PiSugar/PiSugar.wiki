@@ -26,3 +26,9 @@ One tap to turn on, dual taps to turn it off. No need to detach.
 
 #### Place It Anywhere
 With iron sheets inside, you can place your pi zero anywhere with magnet.
+
+## 3D Printed Case
+
+Basic components: https://github.com/PiSugar/PiSugar/tree/master/model1
+
+Lids for PHATs: https://github.com/PiSugar/pisugar-case-pihat-cap
