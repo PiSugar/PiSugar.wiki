@@ -60,7 +60,9 @@ For more details, please refer to: https://github.com/PiSugar/pisugar-power-mana
 
 Please use PiSugar's USB port for charging. If you use pi0's USB port it won't charge PiSugar, and PiSugar will turn off automatically since the external power is enough for pi0 to run.
 
-You can get the charging status from webUI or api. Please note that it's calculated by software, based on whether the battery level is increasing. So when it's 100% then you can't tell if it's connecting to external USB power.
+You can get the charging status from webUI or api. 
+
+On 4-led version, the charging status is calculated by software, based on whether the battery level is increasing. So when it's 100% then you can't tell if it's connecting to external USB power.
 
 ## Schedule Wake Up
 
