@@ -6,9 +6,11 @@ PiSugar Power Manager is a software created for PiSugar 2 serises.
 
 https://github.com/PiSugar/pisugar-power-manager-rs
 
-## Before Install
+## IMPORTANT
 
-This software will occupy i2c addresses 0x32(RTC) and 0x75(PowerIC). Please avoid other phats using these addresses.
+* This software will occupy i2c addresses 0x32(RTC) and 0x75(PowerIC). Please avoid other phats using these addresses.
+
+* We had upgradged PiSugar2 to new model. To identify it, please check the charging indicate led count, 4-leds is for old model, 2-leds is for new model. The new model is able to accurately detected the charging status and control the charging recycle. 
 
 After attaching PiSugar2 to you pi, you can use the following commands to see whether it works properly:
 
@@ -100,8 +102,12 @@ Or
 | get battery             | battery level % | battery: [number] |
 | get battery_i           | BAT current in A | battery_i: [number] |
 | get battery_v           | BAT votage in V | battery_v: [number] |
-| get battery_charging    | charging status  | battery_charging: [true\|false] |
+| get battery_charging    | charging status (for new model please use battery_power_plugged and battery_allow_charging to get charging status)  | battery_charging: [true\|false] |
 | get model               | pisugar model | model: PiSugar 2 |
+| get battery_led_amount  | charging led amount (2 is for new model) | battery_led_amount: [2\|4] |
+| get battery_power_plugged  | charging usb plugged (new model only) | battery_power_plugged: [true\|false] |
+| get battery_charging_range | charging range restart_point% stop_point% (new model only)  | battery_charging_range: [number, number]|
+| get battery_allow_charging | whether charging is allowed when usb is plugged  (new model only)  | battery_allow_charging: [true\|false]|
 | get rtc_time            | rtc clock | rtc_time: [ISO8601 time string] |
 | get rtc_alarm_enabled   | rtc wakeup alarm enable | rtc_alarm_enabled: [true\|false] |
 | get rtc_alarm_time      | rtc wakeup alarm time | rtc_alarm_time: [ISO8601 time string] |
@@ -119,7 +125,7 @@ Or
 | set_button_shell | auto shutdown level | safe_shutdown_level [single\|double\|long] [shell] |
 | set_safe_shutdown_level | set auto shutdown level % | safe_shutdown_level [number] |
 | set_safe_shutdown_delay | set auto shutdown delay in second | safe_shutdown_delay [number]|
-
+| set_battery_charging_range | set charging range | set_battery_charging_range [number, number]|
 
 ## Uninstall
 
