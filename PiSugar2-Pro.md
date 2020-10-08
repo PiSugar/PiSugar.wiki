@@ -87,7 +87,9 @@ Activation process is required by IP5312. once the battery level drop to very lo
 
 ## 3D Printed Case
 
-Case for PiSugar2 pro is under developing.
+We now have a case designed for PiSugar2 pro. Please note that it's a beta version.
+
+Please visit https://github.com/PiSugar/PiSugar/tree/master/model_pro
 
 ## Documents
 
