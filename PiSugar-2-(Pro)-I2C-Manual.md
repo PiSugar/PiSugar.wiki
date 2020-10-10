@@ -6,7 +6,7 @@ Chip model: ip5209 & ip5312
 Document revision table
 | Who | What | When |
 | :-: | :-: | :-: |
-| Jan Paul Klompmaker | Original creator/translator document.With approval and reference documentation from PiSugar Team | 25 September 2020 |
+| Jan Paul Klompmaker | Original creator/translator document. <br>With approval and reference documentation from PiSugar Team | 25 September 2020 |
 
 Introduction
 ============
