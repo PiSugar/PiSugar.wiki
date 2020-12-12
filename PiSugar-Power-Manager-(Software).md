@@ -88,7 +88,7 @@ Examples:
     get model
     rtc_alarm_set 2020-06-26T16:09:34+08:00 127
     set_button_enable long 1
-    set_button_enable long sudo shutdown now
+    set_button_shell long sudo shutdown now
     safe_shutdown_level 3
     safe_shutdown_delay 30
     <ctrl+c to break>
