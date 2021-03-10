@@ -16,3 +16,7 @@ Take a look at our products:
 * [PiSugar Power Manager (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Software))
 * [PiSugar WiFi Config (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-WiFi-config)
 
+Here are certifications of our products:
+[PiSugar Certification](https://github.com/PiSugar/pisugar-documents)
+
+
