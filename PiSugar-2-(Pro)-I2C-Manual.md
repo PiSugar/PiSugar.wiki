@@ -95,7 +95,7 @@ i2cset -y 1 0x75 0x53 0xf
 Step 3 – Read the value from register 0x55
 ------------------------------------------
 
-I2cget -y 1 0x75 0x55
+i2cget -y 1 0x75 0x55
 
 | Bit(s) | Name | Description | R/W | Reset |
 | :-: | :-: | :-: | :-: | :-: |
