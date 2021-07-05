@@ -34,7 +34,7 @@ If you cannot find any devices, or see lots of 'X.XX.X.X...' things, please try 
 Run the following script on your pi:
 
 ```
-curl http://cdn.pisugar.com/release/Pisugar-power-manager.sh | sudo bash
+curl http://cdn.pisugar.com/release/pisugar-power-manager.sh | sudo bash
 ```
 After finished, you can manage the battery by visiting http://\<your raspberry ip\>:8421 in your browser.
 
