@@ -13,7 +13,8 @@ Take a look at our products:
 * [PiSugar1](https://github.com/PiSugar/PiSugar/wiki/PiSugar1)
 * [PiSugar2](https://github.com/PiSugar/PiSugar/wiki/PiSugar2)
 * [PiSugar2 Pro](https://github.com/PiSugar/PiSugar/wiki/PiSugar2-Pro)
-* [PiSugarS & PiSugarS pro](https://github.com/PiSugar/PiSugar/wiki/PiSugarS)
+* [PiSugarS](https://github.com/PiSugar/PiSugar/wiki/PiSugarS)
+* [PiSugarS pro](https://github.com/PiSugar/PiSugar/wiki/PiSugarS-Pro)
 * [PiSugar Power Manager (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Software))
 * [PiSugar WiFi Config (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-WiFi-config)
 
