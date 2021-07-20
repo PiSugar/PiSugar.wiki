@@ -44,7 +44,7 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 | Shut down while charging | Not Support| Support| Support| Support| Support|
 | External power-off | Cause restart| Keep working | Keep working | Keep working | Keep working |
 | External power off detection | Not Support| Support* | Support* | Support| Support|
-| Automatic power on when external power is restored (battery is not exhausted)| Not Support| Support| Support| Support**| Support**|
+| Automatic power on when external power is restored (battery is not exhausted)| Support| Support| Support| Support**| Support**|
 | Automatic power on when external power is restored (battery is exhausted)| Support| Support| Support| Support| Support|
 | RTC| Not Support| Not Support| Not Support| Support| Support|
 | Timing boot| Not Support| Not Support| Not Support| Support| Support|
