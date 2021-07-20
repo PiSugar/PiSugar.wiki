@@ -1,4 +1,5 @@
 ![1626444088_1_.jpg](https://i.loli.net/2021/07/17/J9rpKcwdjoPXugZ.png)
+
 PiSugar S Plus is the same as PiSugar 2 pro for Raspberry Pi 2/3A/3B/3B+/4B, but with fewer functions and convenient UPS settings.
 ![.2..JPG](https://i.loli.net/2021/06/18/8RmqKXl9TSYEwtd.jpg)
 
