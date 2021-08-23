@@ -68,5 +68,15 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 # Charging (Same as PiSugar2 Pro)
 Please use PiSugar's type-c or micro USB port for charging. 
 
+# Welding interface
+Some welding interfaces are reserved on the PCB to facilitate expansion according to their own needs
+![](https://cdn.pisugar.com/img/PiSugarSPlus.jpg)
+
+BTN: Expandable button, default low voltage, will trigger raspberry pie startup when the voltage is pulled high
+
+CTRL, ON, OFF: Expandable switch. When CTRL is connected to ON, power on. When CTRL is connected to OFF, power off.
+
+VIN, GND: Extended input power supply. Any 5V power supply can be used as input. Max voltage is 5.6V, exceeding this limit may cause permanent damage
+
 # Documents
 Please refer to: https://github.com/PiSugar/pisugar-documents
