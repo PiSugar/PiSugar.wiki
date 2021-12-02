@@ -28,7 +28,9 @@ PiSugar S is designed for pi-zeros like PiSugar 2, but with less functions and c
 > * Pressing the button will trigger SCL to low level, and if the Raspberry Pi is off, it will wake up the system. If the Raspberry Pi is turned on, it can be used as a custom button. 
 > * Because SCL is not continuously pulled down, I2C functions normally.
 
+###  Example script
 
+https://github.com/PiSugar/pisugar-power-manager-rs/blob/master/scripts/PiSugarSButtonActive.sh
 #  Battery protection
 When the battery voltage is lower than 3V, PiSugar S will shut down immediately. It will not turn on again until the battery voltage up to 3.6V.
 
