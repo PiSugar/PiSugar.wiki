@@ -18,7 +18,7 @@ PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply s
 * PiSugar 3 provides hardware battery protection like never before, limiting battery voltage to nearly 80%. When charging protection is turned on, the battery cycles life can be improved.
 
 * Set up quadruple overvoltage protection function, overcurrent protection function and undervoltage protection function to ensure the safety of the Raspberry Pi, PiSugar as well as the lithium battery.
-Features
+## Features
 * Full functions UPS
 * Anti-Mistaken Touch Switch
 * OTA firmware upgrade
@@ -227,3 +227,5 @@ Function description: a. When the function is turned on, PiSugar will turn on th
 b. This function will not be reset due to restart. 
 c. Turning off this function requires manual settings.
 WebUI supports this function.
+
+
