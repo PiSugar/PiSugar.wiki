@@ -39,7 +39,7 @@ PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply s
 
 
 
-# Electrical Specifications
+## Electrical Specifications
 
 | Electrical Specifications      | PiSugar 3 Plus    |  PiSugar 3  |
 | :------   | :-----:   | :----: |
@@ -51,7 +51,7 @@ PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply s
 
 
 
-# Table of I2C
+## Table of I2C
 Control Register Address: 0x57
 
  Register address	7	6	5	4	3	2	1	0
@@ -107,7 +107,7 @@ Control Register Address: 0x57
 * When directly modifying the I2C register, you need to read the value of the corresponding register first. Write the calculated value into this register after performing AND operation on the BIT bits that need to be modified. At the same time, make sure that only the bits that need to be modified are modified, and the values of other bits cannot be modified at will.
 
 
-Function specifications
+## Function specifications
 PiSugar 3 has many advanced power functions that can be set up, which are described below.
 
 Some functions can be operated on WebUI, indicating that this function does not need to be manually set up by I2C, only in WebUI. At the same time, the WebUI interface can be set up directly through the command line. The function set through the WebUI will retain the settings  in the Raspberry Pi system and will not be set to the default value after restart or battery reset.
