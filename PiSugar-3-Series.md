@@ -1,37 +1,39 @@
 # PiSugar 3 Series
 PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply series, making Raspberry Pi a portable device. With the on-board RTC, the Raspberry Pi can get the correct time whether it’s powered or networked.
  
-* A new design based on the feedback of PiSugar2, using independent MCU control to achieve communication and functions. The device firmware can be upgraded without any additional equipment. Only with a simple demand, firmware upgrades can be achieved through Raspberry Pi, let the device get new features at any time.
-
-* PiSugar 3 continues to use the pogo pin design to connect with Raspberry Pi from the back. In this way, it does not occupy the GPIO, and is compatible with other GPIO devices.
-
-* PiSugar 3 communicates with the Raspberry Pi through the I2C interface and is compatible with most I2C devices. In addition, the I2C communication address can be customized to avoid I2C address conflicts.
-
-* PiSugar 3 has full UPS functions and can set up multiple awakening methods to meet various unique project needs.
-
-* PiSugar 3 plus keeps running/working when external power is connecting or disconnecting to avoid data loss. PiSugar 3 can infer whether the external power supply is powered, whether the external power supply is disconnected, and also the battery voltage status through the data interface. Users can determine if they need to actively shut down for data protection and can set the device to automatically turn on when the external power supply is restored. With the combination of the above functions, the device can keep running as long as possible on the premise of safety.
-
-* PiSugar 3 adds a software watchdog function. When the function is turned on, the dog needs to be kicked regularly, which can effectively prevent the Raspberry Pi from crashing and improve the reliability of the system.
-
-* In light load condition, the 5000mah battery can be continuously used for Raspberry Pi 4B for 6 hours. With ultra-low power consumption design, the on-board RTC can keep the clock running for more than one year when PiSugar is off.
-
-* PiSugar 3 provides hardware battery protection like never before, limiting battery voltage to nearly 80%. When charging protection is turned on, the battery cycles life can be improved.
-
-* Set up quadruple overvoltage protection function, overcurrent protection function and undervoltage protection function to ensure the safety of the Raspberry Pi, PiSugar as well as the lithium battery.
 ## Features
-* Full functions UPS
-* Anti-Mistaken Touch Switch
-* OTA firmware upgrade
-* TypeC/mircroUSB dual charging interface
-* Designed for Raspberry Pi 3B/3B+/4B
-* Back contact, easy to install, does not occupy GPIO
-* I2C function control, address can be set
-* Custom button
-* Soft shutdown (hardware notification software shutdown)
-* WebUI
-* Software watchdog
-* On-board RTC
-* Hardware battery protection
+* **Full functions UPS**
+
+   PiSugar 3 has full UPS functions and can set up multiple awakening methods to meet various unique project needs.
+
+   PiSugar 3 keeps running/working when external power is connecting or disconnecting to avoid data loss. PiSugar 3 can infer whether the external power supply is powered, whether the external power supply is disconnected, and also the battery voltage status through the data interface. Users can determine if they need to actively shut down for data protection and can set the device to automatically turn on when the external power supply is restored. With the combination of the above functions, the device can keep running as long as possible on the premise of safety.
+* **Anti-Mistaken Touch Switch**
+* **OTA firmware upgrade**
+* **TypeC/mircroUSB dual charging interface**
+* **Designed for Raspberry Pi 3B/3B+/4B**
+* **Back contact, easy to install, does not occupy GPIO**
+
+   PiSugar 3 continues to use the pogo pin design to connect with Raspberry Pi from the back. In this way, it does not occupy the GPIO, and is compatible with other GPIO devices.
+* **I2C function control, address can be set**
+
+   PiSugar 3 communicates with the Raspberry Pi through the I2C interface and is compatible with most I2C devices. In addition, the I2C communication address can be customized to avoid I2C address conflicts.
+
+* **Custom button**
+* **Soft shutdown**
+    (hardware notification software shutdown)
+* **WebUI**
+* **Software watchdog**
+
+   PiSugar 3 adds a software watchdog function. When the function is turned on, the dog needs to be kicked regularly, which can effectively prevent the Raspberry Pi from crashing and improve the reliability of the system.
+* **On-board RTC**
+   A new design based on the feedback of PiSugar2, using independent MCU control to achieve communication and functions. The device firmware can be upgraded without any additional equipment. Only with a simple demand, firmware upgrades can be achieved through Raspberry Pi, let the device get new features at any time.
+
+   With ultra-low power consumption design, the on-board RTC can keep the clock running for more than one year when PiSugar is off.
+* **Hardware battery protection**
+
+   PiSugar 3 provides hardware battery protection like never before, limiting battery voltage to nearly 80%. When charging protection is turned on, the battery cycles life can be improved.
+
+
 
 
 Electrical Specifications
@@ -43,9 +45,7 @@ Electrical Specifications
 
 
 
-
-
-Table of I2C
+# Table of I2C
 Control Register Address: 0x57
 
  Register address	7	6	5	4	3	2	1	0
