@@ -250,7 +250,8 @@ WebUI supports this function.
 
    **Register address:** 
 
-   1. set up:he 4th bit of the 0x03 address;2. query whether to enter the soft shutdown state: the 3rd bit of the 0x03 address.
+   1. set up:he 4th bit of the 0x03 address;
+   2. query whether to enter the soft shutdown state: the 3rd bit of the 0x03 address.
 
 
    **Register operation:** 
@@ -442,5 +443,3 @@ Operating instructions: RTC has a write protection function in order to prevent 
    b. This function will not be reset due to restart. 
    c. Turning off this function requires manual settings.
 WebUI supports this function.
-
-
