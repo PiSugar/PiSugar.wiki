@@ -340,6 +340,7 @@ WebUI supports this function.
    **default value:**
 
    This function is off by default, it resets to off when restarting.
+   
    **WebUI does not support this function.**
 
 1. Battery capacity reading
