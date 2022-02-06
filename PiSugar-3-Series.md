@@ -44,6 +44,7 @@ PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply s
 | Output                    |     5V-3Amax      |    5V-2.5Amax     |
 | Battery capacity          |      5000mah      |      1200mah      |
 | Communication interface   | 0x57/0x68 address | 0x57/0x68 address |
+| Size of PCB   | 65mmX56mm | 65mmX30mm |
 
 ## Table of I2C
    c.ntrol
