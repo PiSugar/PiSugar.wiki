@@ -515,7 +515,7 @@ WebUI supports this function.
 
    MDAT/MSCL: I2C main interface, no function at this time
 
-   SDAT/SSCL: I2C slave interface, connected to raspberry pie I2C interface
+   SDAT/SSCL: I2C slave interface, connected to Raspberry Pi I2C interface
 
 1. 5V Input Pad
 
