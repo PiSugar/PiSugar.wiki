@@ -1,6 +1,23 @@
 # PiSugar 3 Series
 PiSugar 3 is the third generation of PiSugar Raspberry Pi battery power supply series, making Raspberry Pi a portable device. With the on-board RTC, the Raspberry Pi can get the correct time whether it’s powered or networked.
 
+## Software Installation
+
+Run the following script on your pi:
+
+```
+curl http://cdn.pisugar.com/release/pisugar-power-manager.sh | sudo bash
+```
+After finished, you can manage the battery by visiting http://\<your raspberry ip\>:8421 in your browser.
+
+<p>
+  <img width="600" src="http://cdn.pisugar.com/pisugar2/images/ui.png?imageView2/0/w/800">
+</p>
+
+PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less than 2% pi0 cpu) and exquisite designed webUI. 
+
+User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Software)
+
 ## Features
 * **Full functions UPS**
 
