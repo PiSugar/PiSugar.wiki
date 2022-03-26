@@ -1,5 +1,3 @@
-# PiSugar3 Series
-
 PiSugar3 is the third generation of PiSugar, making Raspberry Pi a portable device. With an standalone MCU, PiSugar3 supports more powerful features. 
 
 ## Software Installation
@@ -98,7 +96,7 @@ Some functions can be operated on WebUI, indicating that this function does not 
 
    **Register address:**
 
-   the 6th bit of the 0X02 address
+   the 7th bit of the 0X02 address
 
    **Register operation:**
 
