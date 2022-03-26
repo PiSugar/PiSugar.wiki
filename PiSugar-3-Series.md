@@ -36,17 +36,13 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 
    PiSugar 3 provides hardware battery protection like never before, limiting battery voltage to nearly 80%. When charging protection is turned on, the battery cycles life can be improved.
 
-### ⭐️ **Software watchdog**
-
-   PiSugar 3 has a software watchdog function. When the function is turned on, the dog needs to be kicked regularly, which can effectively prevent the Raspberry Pi from crashing and improve the reliability of the system.
-
-### ⭐️ **TypeC charging interface**
-
-   Both the PiSugar 3 and PiSugar 3 Plus have TypeC charging port. PiSugar3 Plus has an alternative micro-USB charging port.
-
 ### ⭐️ **I2C control, mutable address**
 
    PiSugar 3 communicates with the Raspberry Pi through the I2C interface and is compatible with most I2C devices. In addition, the I2C communication address can be customized to avoid I2C address conflicts.
+
+### ⭐️ **Software watchdog**
+
+   PiSugar 3 has a software watchdog function. When the function is turned on, the dog needs to be kicked regularly, which can effectively prevent the Raspberry Pi from crashing and improve the reliability of the system.
 
 ### ⭐️ **Anti-Mistaken Touch Switch**
 
@@ -56,6 +52,10 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 * **Back contact, easy to install, does not occupy GPIO**
 
    PiSugar 3 continues to use the pogo pin design to connect with Raspberry Pi from the back. In this way, it does not occupy the GPIO and is compatible with other GPIO devices.
+
+**TypeC charging interface**
+
+   Both the PiSugar 3 and PiSugar 3 Plus have TypeC charging port. PiSugar3 Plus has an alternative micro-USB charging port.
 
 * **Onboard RTC**
 
