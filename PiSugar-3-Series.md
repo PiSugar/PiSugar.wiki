@@ -46,6 +46,8 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 
 ### ⭐️ **Anti-Mistaken Touch Switch**
 
+Click and hold the power button to turn on/off. This feature can be turn off in software.
+
 
 ## Other Features
 
@@ -106,6 +108,7 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 | 10                     |     Power Button Pad    |    Trigger power button function when connected to BAT(PAD:2)       |
 | 11                     |     5V Output Pad    |    Connected to system 5V output, connected to Raspberry Pi 5V       |
 
+* Note: the small round button on the board is for reseting the hardware. It's not an activation button as that on PiSugar 2.
 
 ## I2C Datasheet
 
