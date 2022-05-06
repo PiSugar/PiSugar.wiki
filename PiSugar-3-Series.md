@@ -148,6 +148,8 @@ Some functions can be operated on WebUI, indicating that this function does not 
 
    TAP Button State Cleanup
 
+   **Minimum firmware version: 1.2.4**
+
 1. External power supply detection
 
    **Register address:**
