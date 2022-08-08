@@ -81,9 +81,9 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 | 1                     |     GND    |     PiSugar's GND, 0V, all GNDs are connected, if connected to the Raspberry Pi, also directly to the Raspberry Pi's GND      |
 | 2                     |     BAT    |     Battery Positive, 3V-4,2V      |
 | 3                     |     USB Input    |     Input voltage 4.5V-5.2V      |
-| 4                     |     Custom function button    |    See fuction decription bellow       |
+| 4                     |     Custom function button    |    See the function description above       |
 | 5                     |     Power switch    |           |
-| 6                     |     Auto startup switch    |    See fuction decription bellow       |
+| 6                     |     Auto startup switch    |    See the function description above       |
 | 7                     |     5V Input Pad    |    Connect to USB interface 5V input       |
 | 8                     |     Custom Button Pad    |    Trigger custom button function when connected to GND(PAD:1)       |
 | 9                     |     Power switch Pad    |    Power om when connected to ON pad(PAD:10)       |
