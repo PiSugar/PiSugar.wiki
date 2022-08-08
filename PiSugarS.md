@@ -15,12 +15,12 @@ PiSugar S is designed for pi-zeros like PiSugar 2, but with less functions and c
 1. Tighten the four screws (M2.5) from the pi-side
 1. Turn on the power switch and enjoy!
 
-# Auto start up fuction
+# Auto start up fuction and custom button
 ### Turn on the fuction swith
 > * If the external power is restored during the Raspberry Pi system shutdown, the system will be waked up.
 > * If external power supply is available, the SCL pin is low level.Otherwise, it will remain high. 
 > * Since SCL is low during the existence of external power supply, I2C communication cannot be used.
-> * Because they use the same wake-up pin as the start button, they interact with each other.
+> * Because they use the same wake-up pin as the custom button, they interact with each other.
 
 ### Turn off the fuction swith
 
@@ -61,6 +61,34 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 **: Two independent power supplies are required
 
 ***: Refer to github function description
+
+# PCB instructions
+
+   **PiSugarS**
+
+<p>
+  <img width="500" title="PiSugar3" src="https://cdn.pisugar.com/img/PiSugar3-1200mah.jpg?imageView2/0/w/800">
+</p>
+
+   **PiSugarS Plus**
+
+<p>
+  <img width="500" title="PiSugar3" src="https://cdn.pisugar.com/img/PiSugar3-5000mah.jpg?imageView2/0/w/800">
+</p>
+
+| Position |  Name   |     Description    |
+| :------------------------ | :---------------: | :---------------: |
+| 1                     |     GND    |     PiSugar's GND, 0V, all GNDs are connected, if connected to the Raspberry Pi, also directly to the Raspberry Pi's GND      |
+| 2                     |     BAT    |     Battery Positive, 3V-4,2V      |
+| 3                     |     USB Input    |     Input voltage 4.5V-5.2V      |
+| 4                     |     Custom function button    |    See fuction decription bellow       |
+| 5                     |     Power switch    |           |
+| 6                     |     Auto startup switch    |    See fuction decription bellow       |
+| 7                     |     5V Input Pad    |    Connect to USB interface 5V input       |
+| 8                     |     Custom Button Pad    |    Trigger custom button function when connected to GND(PAD:1)       |
+| 9                     |     Power switch Pad    |    Power om when connected to ON pad(PAD:10)       |
+| 10                     |     Power On Pad    |           |
+| 11                     |     5V Output Pad    |    Connected to system 5V output, connected to Raspberry Pi 5V       |
 
 # Charging (Same as PiSugar2)
 Please use PiSugar's type-c or micro USB port for charging. 
