@@ -1,6 +1,6 @@
 ![1626444088_1_.jpg](https://i.loli.net/2021/07/17/J9rpKcwdjoPXugZ.png)
 
-PiSugar S is designed for pi-zeros like PiSugar 2, but with less functions and convenient UPS settings.
+PiSugar S serial is designed for Raspberry Pi like PiSugar 2, but with fewer functions and convenient UPS settings.
 ![.2.JPG](https://i.loli.net/2021/06/18/X9Ir1a5gjimQ8lh.jpg)
 
 # Hardware SPECS
