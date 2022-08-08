@@ -1,13 +1,12 @@
 ![1626444088_1_.jpg](https://i.loli.net/2021/07/17/J9rpKcwdjoPXugZ.png)
 
 PiSugar S serial is designed for Raspberry Pi like PiSugar 2, but with fewer functions and convenient UPS settings.
-![.2.JPG](https://i.loli.net/2021/06/18/X9Ir1a5gjimQ8lh.jpg)
 
 # Hardware SPECS
 * MicroUSB: charging port
 * Power Switch
 * Start up button
-![.main.JPG](https://i.loli.net/2021/06/18/RDC39SuntYbJq1r.jpg)
+* Auto Star up function switch
 
 # Hardware Installation
 1. Turn the power switch to off
