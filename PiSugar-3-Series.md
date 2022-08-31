@@ -640,7 +640,8 @@ pi@PI4B:~ $ i2cdetect -y 1
 
 Then you can use the hwclock command
 
-```pi@PI4B:~ $ sudo hwclock -r
+```
+pi@PI4B:~ $ sudo hwclock -r
 2022-08-31 12:46:36.849895+08:00
 pi@PI4B:~ $ sudo hwclock -w
 pi@PI4B:~ $ 
