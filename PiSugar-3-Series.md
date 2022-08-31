@@ -642,7 +642,9 @@ Then you can use the hwclock command
 
 ```
 pi@PI4B:~ $ sudo hwclock -r
-2022-08-31 12:46:36.849895+08:00
+2020-01-22 08:00:27.671798+08:00
 pi@PI4B:~ $ sudo hwclock -w
+pi@PI4B:~ $ sudo hwclock -r
+2022-08-31 13:14:31.619253+08:00
 pi@PI4B:~ $ 
 ```
