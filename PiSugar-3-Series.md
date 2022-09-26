@@ -30,7 +30,9 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 
   You can use following command to update the firmware of PiSugar3(lastest:1.2.6):
   
-  `curl https://cdn.pisugar.com/release/PiSugarUpdate.sh | sudo bash`
+```
+curl https://cdn.pisugar.com/release/PiSugarUpdate.sh | sudo bash
+```
 
 ### ⭐️ **Hardware battery protection**
 
