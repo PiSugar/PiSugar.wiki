@@ -8,6 +8,16 @@ PiSugar S serial is designed for Raspberry Pi like PiSugar 2, but with fewer fun
 * Start up button
 * Auto Star up function switch
 
+## Electrical Specifications
+
+| Electrical Specifications |  PiSugar 3 Plus   |     PiSugar 3     |
+| :------------------------ | :---------------: | :---------------: |
+| Input                     |     5V-3Amax      |     5V-3Amax      |
+| Output                    |     5V-3Amax      |    5V-2.5Amax     |
+| Battery capacity          |      5000mah      |      1200mah      |
+| Communication interface   | 0x57/0x68 address | 0x57/0x68 address |
+| Size of PCB               |     65mmX56mm     |     65mmX30mm     |
+
 # Hardware Installation
 1. Turn the power switch to off
 1. Attach pi-zero's back to the pin side of PiSugarS
