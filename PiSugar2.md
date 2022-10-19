@@ -16,6 +16,16 @@ Based on PiSugar1, we added UPS, RTC and I2C features on this version.
 * Power Switch
 * Programable Tap Button
 
+## Electrical Specifications
+
+| Electrical Specifications |      PiSugar 3     |
+| :------------------------ |  :---------------: |
+| Input                     |     5V-3Amax      |
+| Output                    |     5V-2.5Amax     |
+| Battery capacity          |       1200mah      |
+| Communication interface   |  0x75/0x32 address |
+| Size of PCB               |      65mmX30mm     |
+
 ## Hardware Installation
 
 <p>
