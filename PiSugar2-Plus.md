@@ -20,6 +20,16 @@ So here comes PiSugar2 Pro, a special PiSugar version for Raspberry Pi 2/3A/3B/3
 * Power Switch & Turbo Switch
 * Programable Tap Button
 
+## Electrical Specifications
+
+| Electrical Specifications |  PiSugar 2 Plus   |
+| :------------------------ | :---------------: | 
+| Input                     |     5V-3Amax      | 
+| Output                    |     5V-3Amax      | 
+| Battery capacity          |      5000mah      | 
+| Communication interface   | 0x75/0x32 address |
+| Size of PCB               |     65mmX56mm     |
+
 <p align="left">
   <img width="400" src="http://cdn.pisugar.com/img/pro-1.JPG?imageView2/0/w/800">
 </p>
