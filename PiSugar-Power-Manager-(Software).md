@@ -127,6 +127,10 @@ Or
 | set_safe_shutdown_delay | set auto shutdown delay in second | safe_shutdown_delay [number]|
 | set_battery_charging_range | set charging range | set_battery_charging_range [number, number]|
 
+## Server Configuration
+
+https://github.com/PiSugar/pisugar-power-manager-rs/blob/master/doc/config.md
+
 ## Uninstall
 
 ```
