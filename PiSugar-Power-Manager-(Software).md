@@ -2,7 +2,7 @@
   <img width="320" src="https://raw.githubusercontent.com/JdaieLin/PiSugar/master/logo.jpg">
 </p>
 
-PiSugar Power Manager is a software created for PiSugar 2 serises.
+PiSugar Power Manager is a software created for PiSugar 2/3 serises.
 
 https://github.com/PiSugar/pisugar-power-manager-rs
 
