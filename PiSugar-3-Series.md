@@ -1,5 +1,13 @@
 PiSugar3 is the third generation of PiSugar, making Raspberry Pi a portable device. With an standalone MCU, PiSugar3 supports more powerful features. 
 
+## Power-On
+
+The Pisugar 3 has the accidental touch prevention feature enabled by default. 
+
+The power-on method is to short press and then long press.
+
+
+
 ## Software Installation
 
 Run the following script on your pi:
