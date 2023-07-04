@@ -100,7 +100,7 @@ Or
 | Command | Description | Response/Usage |
 | :- | :-: | :-: |
 | get battery             | battery level % | battery: [number] |
-| get battery_i           | BAT current in A | battery_i: [number] |
+| get battery_i           | BAT current in A (PiSugar 2 only) | battery_i: [number] |
 | get battery_v           | BAT votage in V | battery_v: [number] |
 | get battery_charging    | charging status (for new model please use battery_power_plugged and battery_allow_charging to get charging status)  | battery_charging: [true\|false] |
 | get model               | pisugar model | model: PiSugar 2 |
