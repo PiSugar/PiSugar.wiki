@@ -24,13 +24,13 @@ PiSugar S serial is designed for Raspberry Pi like PiSugar 2, but with fewer fun
 1. Turn on the power switch and enjoy!
 
 # Auto start up fuction and custom button
-### Turn on the fuction swith
+### Turn on the fuction switch
 > * If the external power is restored during the Raspberry Pi system shutdown, the system will be waked up.
 > * If external power supply is available, the SCL pin is low level.Otherwise, it will remain high. 
 > * Since SCL is low during the existence of external power supply, I2C communication cannot be used.
 > * Because they use the same wake-up pin as the custom button, they interact with each other.
 
-### Turn off the fuction swith
+### Turn off the fuction switch
 
 > * Whether the external power supply is connected or not does not affect the SCL pin, and will not wake up the system.
 > * Pressing the button will trigger SCL to low level, and if the Raspberry Pi is off, it will wake up the system. If the Raspberry Pi is turned on, it can be used as a custom button. 
