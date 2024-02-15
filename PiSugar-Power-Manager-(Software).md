@@ -34,12 +34,12 @@ If you cannot find any devices, or see lots of 'X.XX.X.X...' things, please try 
 Run the following script on your pi:
 
 ```
-curl http://cdn.pisugar.com/release/pisugar-power-manager.sh | sudo bash
+curl https://cdn.pisugar.com/release/pisugar-power-manager.sh | sudo bash
 ```
 After finished, you can manage the battery by visiting http://\<your raspberry ip\>:8421 in your browser.
 
 <p>
-  <img width="600" src="http://cdn.pisugar.com/pisugar2/images/ui.png?imageView2/0/w/800">
+  <img width="600" src="https://cdn.pisugar.com/pisugar2/images/ui.png?imageView2/0/w/800">
 </p>
 
 PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less than 2% pi0 cpu) and exquisite designed webUI. 
