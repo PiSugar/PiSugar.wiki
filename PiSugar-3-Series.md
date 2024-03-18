@@ -12,7 +12,8 @@ The power-on method is to short press and then long press.
 Run the following script on your pi:
 
 ```
-curl http://cdn.pisugar.com/release/pisugar-power-manager.sh | sudo bash
+wget https://cdn.pisugar.com/release/pisugar-power-manager.sh
+bash pisugar-power-manager.sh -c release
 ```
 After finished, you can manage the battery by visiting http://\<your raspberry ip\>:8421 in your browser.
 
