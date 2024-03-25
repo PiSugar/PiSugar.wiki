@@ -45,6 +45,16 @@ After finished, you can manage the battery by visiting http://\<your raspberry i
 
 PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less than 2% pi0 cpu) and exquisite designed webUI. 
 
+One more thing, you can also manage the battery by PiSugar APP.
+
+<p>
+  <img width="1200" src="https://cdn.pisugar.com/pisugar-app/resources/snapshot.jpg">
+</p>
+
+PiSugar App is now available on APP store and Android. It connects the PiSugar-server via port 8423. It allows you manage multiple batteries in your mobile phone!
+
+Click [Here](https://www.pisugar.com/app) to get PiSugar App.
+
 ## Commands of controlling pisugar-server systemd service
 
 ```
