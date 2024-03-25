@@ -48,7 +48,7 @@ PiSugar Power Manager is develop in Rust and Vue2.0, with high performace (less 
 One more thing, you can also manage the battery by PiSugar APP.
 
 <p>
-  <img width="900" src="https://cdn.pisugar.com/pisugar-app/resources/snapshot.jpg?imageView2/0/w/1800">
+  <img width="900" src="https://cdn.pisugar.com/pisugar-app/resources/snapshot.jpg?imageView2/0/w/900">
 </p>
 
 PiSugar App is now available on APP store and Android. It connects the PiSugar-server via port 8423. It allows you manage multiple batteries in your mobile phone!
