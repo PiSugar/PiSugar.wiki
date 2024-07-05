@@ -71,7 +71,7 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 | 9                     |     Power switch Pad    |    Power om when connected to ON pad(PAD:10)       |
 | 10                     |     Power On Pad    |           |
 | 11                     |     5V Output Pad    |    Connected to system 5V output, connected to Raspberry Pi 5V       |
-| 12                     |     SCL    |    Used to automatic startup, button startup, acquiring external charging status, connected to Raspberry Pi GPIO3       |
+| 12                     |     SCL    |    Used for functions such as automatic startup, button startup, acquiring external charging status, connected to Raspberry Pi GPIO3       |
 
 # Charging
 5V 3A
