@@ -49,13 +49,13 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
    **PiSugarS**
 
 <p>
-  <img width="500" title="PiSugarS Plus" src="https://cdn.pisugar.com/img/PiSugarS.jpg">
+  <img width="500" title="PiSugarS Plus" src="https://cdn.pisugar.com/img/PiSugarS240705.jpg">
 </p>
 
    **PiSugarS Plus**
 
 <p>
-  <img width="500" title="PiSugarS Plus" src="https://cdn.pisugar.com/img/PiSugarSPlus.jpg">
+  <img width="500" title="PiSugarS Plus" src="https://cdn.pisugar.com/img/PiSugarSPlus240705.jpg">
 </p>
 
 | Position |  Name   |     Description    |
