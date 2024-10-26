@@ -42,7 +42,7 @@ Here are certifications of our products:
 | Custom button                                       | Not Support   | Support***      | Support         | Support          |
 | Button to turn on                                   | Support       | Support         | Not Support     | Support          |
 | Button to shut down                                 | Support       | Support***      | Support         | Support          |
-| Web UI                                              | Not Support   | Not Support     | Support         | Support          |
+| APP & Web UI                                        | Not Support   | Not Support     | Support         | Support          |
 | Software watchdog                                   | Not Support   | Not Support     | Not Support     | Support          |
 | Start-up watchdog                                   | Not Support   | Not Support     | Not Support     | Support          |
 
