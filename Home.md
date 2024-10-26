@@ -29,6 +29,7 @@ Here are certifications of our products:
 |-----------------------------------------------------|---------------|-----------------|-----------------|------------------|
 | zero                                                | Compatible    | Compatible      | Compatible      | Compatible       |
 | 3A/3B/3B+/4B                                        | Not Support   | Compatible      | Compatible      | Compatible       |
+| 5B                                                  | Not Support   | Not Support     | Not Support     | Compatible       |
 | Data exchange                                       | Not Support   | Not Support     | I2C             | I2C              |
 | Power indicator                                     | LED           | Not Support     | Not Support     | LED              |
 | Use while charging                                  | Support       | Support         | Support         | Support          |
