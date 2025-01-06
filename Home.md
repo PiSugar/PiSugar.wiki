@@ -23,7 +23,7 @@ Here are certifications of our products:
 [PiSugar Certification](https://github.com/PiSugar/pisugar-documents)
 
 
-# Function comparison
+# Features
 
 |                                                     | PiSugar 1     | PiSugarS Series | PiSugar2 Series | PiSugar3 Series  |
 |-----------------------------------------------------|---------------|-----------------|-----------------|------------------|
