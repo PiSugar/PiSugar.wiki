@@ -33,14 +33,14 @@ i2cdump -y 1 0x68
 
 If you cannot find any devices, or see lots of 'X.XX.X.X...' things, please try turning off PiSugar 2 and restart one minutes later.  
 
-## Support Models
+## Support Model List
 
 | Model | Description | Photo |
 | :- | :-: | :-: |
-| PiSugar 3  | PiSugar 3/ PiSugar 3 Plus | - |
-| PiSugar 2 2-led  | PiSugar 2 | - |
-| PiSugar 2 4-led | PiSugar 2 (early model) | - |
-| PiSugar 2 Pro | PiSugar 2 Plus | - |
+| PiSugar 3  | PiSugar 3/ PiSugar 3 Plus | <img width="500" alt="pisugar3" src="https://github.com/user-attachments/assets/c90403ce-f42e-486a-a506-0dd0ba3b8664"><img width="500" alt="pisugar3 plus" src="https://github.com/user-attachments/assets/278228b5-22e9-4155-abde-8758006bf14f">|
+| PiSugar 2 2-leds  | PiSugar 2 | <img width="500" alt="pisugar2-2leds" src="https://github.com/user-attachments/assets/c0d34087-e1c8-4e41-b9b0-07d439128ea1">|
+| PiSugar 2 4-leds | PiSugar 2 (old model) | <img width="500" alt="pisugar2-4leds" src="https://github.com/user-attachments/assets/f611d48e-d04f-4dcd-8c8c-15eb7bd0db25">|
+| PiSugar 2 Pro | PiSugar 2 Plus |  <img width="500" alt="pisugar2 plus" src="https://github.com/user-attachments/assets/09e95248-8fc7-4481-8150-587e46e618cb">|
 
 ## Installation
 
