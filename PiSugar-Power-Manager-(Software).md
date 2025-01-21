@@ -42,7 +42,7 @@ During the installation process, you need to select the corresponding model. Cho
 | PiSugar 3  | PiSugar 3/ PiSugar 3 Plus | <img width="400" alt="pisugar3" src="https://github.com/user-attachments/assets/c90403ce-f42e-486a-a506-0dd0ba3b8664"><img width="400" alt="pisugar3 plus" src="https://github.com/user-attachments/assets/278228b5-22e9-4155-abde-8758006bf14f">|
 | PiSugar 2 2-leds  | PiSugar 2 | <img width="400" alt="pisugar2-2leds" src="https://github.com/user-attachments/assets/c0d34087-e1c8-4e41-b9b0-07d439128ea1">|
 | PiSugar 2 4-leds | PiSugar 2 (old model) | <img width="400" alt="pisugar2-4leds" src="https://github.com/user-attachments/assets/f611d48e-d04f-4dcd-8c8c-15eb7bd0db25">|
-| PiSugar 2 Pro | PiSugar 2 Plus |  <img width="400" alt="pisugar2 plus" src="https://github.com/user-attachments/assets/09e95248-8fc7-4481-8150-587e46e618cb">|
+| PiSugar 2 Pro | PiSugar 2 Plus (Previously named PiSugar 2 Pro) |  <img width="400" alt="pisugar2 plus" src="https://github.com/user-attachments/assets/09e95248-8fc7-4481-8150-587e46e618cb">|
 
 ## Installation
 
