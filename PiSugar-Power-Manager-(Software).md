@@ -35,6 +35,8 @@ If you cannot find any devices, or see lots of 'X.XX.X.X...' things, please try 
 
 ## Support Model List
 
+During the installation process, you need to select the corresponding model. Choosing the correct PiSugar version is essential for the server to function properly.
+
 | Model | Description | Photo |
 | :- | :-: | :-: |
 | PiSugar 3  | PiSugar 3/ PiSugar 3 Plus | <img width="500" alt="pisugar3" src="https://github.com/user-attachments/assets/c90403ce-f42e-486a-a506-0dd0ba3b8664"><img width="500" alt="pisugar3 plus" src="https://github.com/user-attachments/assets/278228b5-22e9-4155-abde-8758006bf14f">|
