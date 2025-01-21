@@ -35,7 +35,7 @@ If you cannot find any devices, or see lots of 'X.XX.X.X...' things, please try 
 
 ## Support Model List
 
-During the installation process, you need to select the corresponding model. Choosing the correct PiSugar version is essential for the server to function properly.
+During the installation process, you need to select the corresponding model. Choosing the correct PiSugar model is essential for the server to function properly.
 
 | Model | Description | Photo |
 | :- | :-: | :-: |
