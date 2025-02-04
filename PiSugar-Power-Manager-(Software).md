@@ -68,7 +68,9 @@ One more thing, you can also manage the battery by PiSugar APP.
 
 PiSugar App is now available on APP store and Android. It connects the PiSugar-server via port 8423. It allows you manage multiple batteries in your mobile phone!
 
-Click [Here](https://www.pisugar.com/app) to get PiSugar App.
+![qrcode 39796c9](https://github.com/user-attachments/assets/fea4f51d-41cf-4248-abf5-383745e9de8d)
+
+Scan QR Code or click [Here](https://www.pisugar.com/app) to get PiSugar App.
 
 ## Commands of controlling pisugar-server systemd service
 
