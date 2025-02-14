@@ -36,7 +36,7 @@ User Guide: https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Softw
 
   A new design based on the feedback of PiSugar2, using independent MCU control to achieve communication and functions. The device firmware can be upgraded without any additional equipment. Only with a simple demand, firmware upgrades can be achieved through Raspberry Pi, letting the device get new features at any time.
 
-  You can use following command to update the firmware of PiSugar3(lastest:1.3.4):
+  You can use following command to update the firmware of PiSugar3 (lastest:1.3.4):
   
 ```
 curl https://cdn.pisugar.com/release/PiSugarUpdate.sh | sudo bash
