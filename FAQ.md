@@ -1,4 +1,4 @@
-#### 1. Why does the Raspberry Pi remain unpowered after the PiSugar is turned on?
+#### 1. Why PiSugar is not able to power Raspberry Pi? Why PiSugar 2/3 cannot be detected on I2C bus?
 
 The common cause of this issue is residual solder mask on the bottom of the Raspberry Pi's GPIO pins. The contact issue with the pogo pins may also cause data communication errors between PiSugar and the Raspberry Pi. 
 
