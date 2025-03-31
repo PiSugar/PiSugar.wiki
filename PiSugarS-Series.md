@@ -73,6 +73,18 @@ Both threshold voltages can be adjusted by rewinding the resistor on the circuit
 | 11                     |     5V Output Pad    |    Connected to system 5V output, connected to Raspberry Pi 5V       |
 | 12                     |     SCL    |    Used for functions such as automatic startup, button startup, acquiring external charging status, connected to Raspberry Pi GPIO3       |
 
+# 3D Printed Case
+
+PiSugarS (Plus) and PiSugar2 (Plus) share the same dimension therefore you can use PiSugar2's cases.
+
+Basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model2
+
+Other basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model
+
+Basic components (for plus): https://github.com/PiSugar/PiSugar/tree/master/model_pro
+
+Lids for piHats (for zero): https://github.com/PiSugar/pisugar-case-pihat-cap
+
 # Charging
 5V 3A
 
