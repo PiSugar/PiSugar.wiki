@@ -4,7 +4,7 @@
 
 Since we can power pi0, why not use the same technique to power a bigger Pi?
 
-So here comes PiSugar2 Pro, a special PiSugar version for Raspberry Pi 2/3A/3B/3B+/4B. It's designed with the same architecture as PiSugar2, with a bigger size and some additional features.
+So here comes PiSugar2 Plus(Pro), a special PiSugar version for Raspberry Pi 2/3A/3B/3B+/4B. It's designed with the same architecture as PiSugar2, with a bigger size and some additional features.
 
 <p align="left">
   <img width="400" src="http://cdn.pisugar.com/img/pro-3.JPG?imageView2/0/w/800">
@@ -81,6 +81,10 @@ echo "get battery" | nc -U -q 0 127.0.0.1 8423
 ```
 
 For more details, please refer to: https://github.com/PiSugar/pisugar-power-manager-rs#unix-domain-socket--webscoket--tcp
+
+## 3D Printed Case
+
+Basic components (for plus): https://github.com/PiSugar/PiSugar/tree/master/model_pro
 
 ## Charging (Same as PiSugar2)
 
