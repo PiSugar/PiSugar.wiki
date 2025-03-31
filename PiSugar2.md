@@ -85,11 +85,13 @@ If you use schedule wake up function, please keep the power switch ON. The batte
 
 We are developing 3D models based on the PiSugar1. Except the shell part, the other parts will remain the same will PiSugar1, as well as the phat lids.
 
-You can get PiSugar2 shell model here: https://github.com/PiSugar/PiSugar/tree/master/model2
+Basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model2
 
-Other basic components: https://github.com/PiSugar/PiSugar/tree/master/model
+Other basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model
 
-Lids for PHATs: https://github.com/PiSugar/pisugar-case-pihat-cap
+Basic components (for plus): https://github.com/PiSugar/PiSugar/tree/master/model_pro
+
+Lids for piHats (for zero): https://github.com/PiSugar/pisugar-case-pihat-cap
 
 ## Extensible
 
