@@ -89,8 +89,6 @@ Basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/mode
 
 Other basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model
 
-Basic components (for plus): https://github.com/PiSugar/PiSugar/tree/master/model_pro
-
 Lids for piHats (for zero): https://github.com/PiSugar/pisugar-case-pihat-cap
 
 ## Extensible
