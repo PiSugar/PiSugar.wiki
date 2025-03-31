@@ -124,6 +124,15 @@ Click and hold the power button to turn on/off. This feature can be turn off in 
 
 For more details, please refer to [PiSugar 3 I2C Datasheet](https://github.com/PiSugar/PiSugar/wiki/PiSugar-3-I2C-Datasheet).
 
+## 3D Printed Case
+
+Basic components (for zero): https://github.com/PiSugar/PiSugar/tree/master/model3
+
+Basic components (for plus): https://github.com/PiSugar/PiSugar/tree/master/model_pro
+
+Lids for piHats (for zero): https://github.com/PiSugar/pisugar-case-pihat-cap
+
+
 ## RTC on board
 
 PiSugar 3 have an RTC on board, which can easily use by hwclock. 
