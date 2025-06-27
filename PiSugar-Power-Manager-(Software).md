@@ -96,7 +96,7 @@ sudo systemctl enable pisugar-server
 
 The service will start automatically after first install. If you stop it, you should restart it manually next time.
 
-## Unix Domain Socket / Webscoket / TCP
+## Unix Domain Socket / Websocket / TCP
 If you need to get the battery data in your own software, you can request via the following ports 
 
 Default ports:
