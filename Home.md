@@ -2,6 +2,17 @@
   <img width="320" src="https://raw.githubusercontent.com/JdaieLin/PiSugar/master/logo.jpg">
 </p>
 
+-----
+
+## 🚧 Documentation Migration Notice
+
+We are currently migrating all content from this wiki to our new documentation site: https://docs.pisugar.com
+
+For the latest updates and comprehensive guides, please refer to the new site. This wiki will no longer be updated.
+
+-----
+
+
 Welcome to the PiSugar wiki!
 
 PiSugar Kitchen begins on developing battery solutions for raspberry pi zero, in what we think is the best way.
