@@ -21,16 +21,16 @@ We believe we can help pi lovers to achieve their dreams with our knowledge and 
 
 Take a look at our products:
 
-* [PiSugar1](https://github.com/PiSugar/PiSugar/wiki/PiSugar1)
-* [PiSugar2](https://github.com/PiSugar/PiSugar/wiki/PiSugar2)
-* [PiSugar2 Plus](https://github.com/PiSugar/PiSugar/wiki/PiSugar2-Plus)
-* [PiSugarS Series](https://github.com/PiSugar/PiSugar/wiki/PiSugarS-Series)
-* [PiSugar3 Series](https://github.com/PiSugar/PiSugar/wiki/PiSugar-3-Series)
-* [PiSugar Power Manager (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-Power-Manager-(Software))
-* [PiSugar WiFi Config (Software)](https://github.com/PiSugar/PiSugar/wiki/PiSugar-WiFi-config)
-* [PiSugar Scripts Example (Software)](https://github.com/PiSugar/pisugar-power-manager-rs/tree/master/scripts)
-* [FAQ](https://github.com/PiSugar/PiSugar/wiki/FAQ)
-* [Where to Buy](https://github.com/PiSugar/PiSugar/wiki/Where-to-Buy)
+* [PiSugar1](https://docs.pisugar.com/docs/product-wiki/battery/pisugar-1)
+* [PiSugar2](https://docs.pisugar.com/docs/product-wiki/battery/pisugar2/pisugar-2)
+* [PiSugar2 Plus](https://docs.pisugar.com/docs/product-wiki/battery/pisugar2/pisugar-2-plus)
+* [PiSugarS Series](https://docs.pisugar.com/docs/product-wiki/battery/pisugar-s-series)
+* [PiSugar3 Series](https://docs.pisugar.com/docs/product-wiki/battery/pisugar3/pisugar-3-series)
+* [PiSugar Power Manager (Software)](https://docs.pisugar.com/docs/product-wiki/battery/pisugar-power-manager)
+* [PiSugar WiFi Config (Software)](https://docs.pisugar.com/docs/useful-tools/pisugar-wifi-config)
+* [PiSugar Scripts Example (Software)](https://docs.pisugar.com/docs/product-wiki/battery/pisugar-scripts-example)
+* [FAQ](https://docs.pisugar.com/docs/product-wiki/battery/faq)
+* [Where to Buy](https://docs.pisugar.com/docs/product-wiki/battery/where-to-buy)
 
 Here are certifications of our products:
 [PiSugar Certification](https://github.com/PiSugar/pisugar-documents)
